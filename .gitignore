@@ -161,3 +161,5 @@ assets/dddff648/treeview/jquery.treeview.css
 assets/dddff648/yiitab/jquery.yiitab.css
 protected/runtime/application.log
 protected/runtime/application.log
+config.bat
+node_modules
